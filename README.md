@@ -29,7 +29,7 @@ Reverse proxy server built in Go with Redis-based caching. Implements request fo
 **[ghstalker](https://github.com/A-noob-in-Coding/ghstalker)**
 A Go CLI tool that fetches and parses GitHub's Events API in real time, converting raw event streams into clean, readable activity summaries.
 
-**Quizify**
+**[Quizify](https://github.com/NU-Projects/Quizify)**
 Spring Boot and PostgreSQL backend for a quiz platform supporting 100+ concurrent users. Includes secure authentication, AI-assisted quiz generation, and real-time student-teacher chat.
 
 **Lost and Found Portal**
