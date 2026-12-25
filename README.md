@@ -32,7 +32,7 @@ A Go CLI tool that fetches and parses GitHub's Events API in real time, converti
 **[Quizify](https://github.com/NU-Projects/Quizify)**
 Spring Boot and PostgreSQL backend for a quiz platform supporting 100+ concurrent users. Includes secure authentication, AI-assisted quiz generation, and real-time student-teacher chat.
 
-**Lost and Found Portal**
+**[Lost and Found Portal](https://github.com/A-noob-in-Coding/lost-and-found-mirror)**
 Express and PostgreSQL backend serving all 6 FAST campuses and 200+ students. Includes secure authentication, automated email notifications, and an admin moderation panel with Cloudinary-based image handling.
 
 ---
