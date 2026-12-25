@@ -2,6 +2,8 @@
 
 **Backend & DevOps Engineer**
 
+DevOps Intern at Siemens Digital Industries Software. Views are my own.
+
 Software Engineering student at FAST NUCES Lahore, focused on backend systems, containerization, and cloud fundamentals. Interested in what happens after the code runs — deployment, caching, proxying, and monitoring — not just the application logic itself.
 
 Resume: https://a-noob-in-coding.github.io/Resume
